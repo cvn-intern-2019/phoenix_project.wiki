@@ -2,7 +2,9 @@
     * [Home view](https://github.com/cvn-intern-2019/phoenix_project/wiki/Home-view)
     * [Sign Up](https://github.com/cvn-intern-2019/phoenix_project/wiki/Sign-Up)
     * [Sign In/ Out](https://github.com/cvn-intern-2019/phoenix_project/wiki/Sign-In--Out)
-    * [Edit profile](https://github.com/cvn-intern-2019/phoenix_project/wiki/Edit-profile)
+    * Profile Management
+        * [Edit profile](https://github.com/cvn-intern-2019/phoenix_project/wiki/Edit-profile)
+        * [Change password](https://github.com/cvn-intern-2019/phoenix_project/wiki/Change-password)
     * [Question sets](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question-sets)
     * [Question](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question)
     * [Play game](https://github.com/cvn-intern-2019/phoenix_project/wiki/Play-game)
