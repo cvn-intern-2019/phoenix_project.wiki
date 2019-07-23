@@ -1,4 +1,4 @@
-* [Specification]()
+* [Specification](#specification)
     * [Edit profile]()
     * [Summary]()
         * [Item descriptions]()
@@ -6,7 +6,7 @@
 * [Internal specification]()
 * [Checklist]()
 
-# Specofocation
+# Specification
 ## Edit profile
 ![alt](https://i.imgur.com/cn3cbqJ.png)
 ## Summary
@@ -29,8 +29,17 @@ After clicked on user menu, user will be redirected to this page. User can chang
 ## Schema, data
 None
 ## Parameters of request:
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+*List*
+* POST /editprofile  
+
+| Change type |      Parameters     |  Value  |  Note  |  
+|-------------|:-------------------:|--------:|-------:|  
+|    Update   |  _token| String  | Hidden CSRF token |  
+|    Update   |  identity | String  | Email of user |  
+
+## Checklist
+| Email |      Expectation response    |
+|-------------|:-------------------:|
+|    Empty   |  Ask user to fill  |
+|    Invalid   |  Editprofile page with wrong format notification |
+|    Valid   |  Redirect to Editprofile |
