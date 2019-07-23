@@ -29,7 +29,7 @@ After clicked on user menu, user will be redirected to this page. User can chang
 ## Schema, data
 None
 ## Parameters of request:
-*List*
+**List**
 * POST /editprofile  
 
 | Change type |      Parameters     |  Value  |  Note  |  
