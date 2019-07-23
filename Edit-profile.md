@@ -11,7 +11,7 @@
 ## Edit profile
 ![alt](https://i.imgur.com/cn3cbqJ.png)
 ## Summary
-After clicked on user menu, user will be redirected to this page. User can change email then press Enter or click on Save button to save change.
+When a logged in user accesses url '/editprofile', user will be redirected to this page. Server will get id from request session then searching for information from database and render for this page. User can change email then press Enter or click on Save button to save change.
 ### Item description
 * Item-1: Username disable field.
 * Item-2: Email input field.
