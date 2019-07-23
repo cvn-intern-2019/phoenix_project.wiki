@@ -8,4 +8,4 @@
 
 # Specofocation
 ## Edit profile
-![alt](http://https://drive.google.com/file/d/1i519M8FR73hFBlopBU1_yBZc2Ae6uiz-/view)
+![alt](https://lh3.google.com/u/0/d/1i519M8FR73hFBlopBU1_yBZc2Ae6uiz-=w1920-h969-iv1)
