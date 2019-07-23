@@ -6,4 +6,4 @@
     * [Question sets](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question-sets)
     * [Question](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question)
     * [Play game](https://github.com/cvn-intern-2019/phoenix_project/wiki/Play-game)
-* [Database]()
+* [Database](https://github.com/cvn-intern-2019/phoenix_project/wiki/Database)
