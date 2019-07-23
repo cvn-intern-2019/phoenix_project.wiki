@@ -17,3 +17,4 @@ Item-2: Email input field.
 Item-3: Link redirect to Change password page.  
 Item-4: Checkbox Capcha.  
 Item-5: Save button.  
+### Operations
