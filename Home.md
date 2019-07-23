@@ -3,7 +3,7 @@
     * [Sign Up](https://github.com/cvn-intern-2019/phoenix_project/wiki/Sign-Up)
     * [Sign In/ Out](https://github.com/cvn-intern-2019/phoenix_project/wiki/Sign-In--Out)
     * [Edit profile](https://github.com/cvn-intern-2019/phoenix_project/wiki/Edit-profile)
-    * [Question sets](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question-sets)
+    * [Question sets](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Active-and-Inactive-a-question-sets)
     * [Question](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question)
     * [Play game](https://github.com/cvn-intern-2019/phoenix_project/wiki/Play-game)
 * [Database](https://github.com/cvn-intern-2019/phoenix_project/wiki/Database)
