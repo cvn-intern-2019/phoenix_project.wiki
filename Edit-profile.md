@@ -45,5 +45,5 @@ None
 |    **Valid**   |  Redirect to Editprofile |
 
 * Empty: Leave the fill empty.
-* Invalid: An email which not following format.
-* Valid: An right formatted email which is available in database.
+* **Invalid**: An email which not following format.
+* **Valid**: An right formatted email which is available in database.
