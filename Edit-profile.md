@@ -4,6 +4,8 @@
         * [Item descriptions](#item-description)
         * [Operations](#operations)
 * [Internal specification](#internal-specification)
+    * [Schema, data](#schema-data)
+    * [Parameters of request](#parameters-of-request)
 * [Checklist](#checklist)
 
 # Specification
