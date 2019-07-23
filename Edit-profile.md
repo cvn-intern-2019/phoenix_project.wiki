@@ -1,4 +1,5 @@
 * [Specification]()
     * [Edit profile]()
+    * [Summary]()
 * [Internal specification]()
 * [Checklist]()
