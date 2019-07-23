@@ -3,7 +3,7 @@
   * [Tables](#Tables)
     * [questions](#table-questions)
     * [questionsets](#table-questionsets)
-    * [user](#table-users)
+    * [users](#table-users)
     * [user_questionset](#table-user_questionset)
     
 # <a name="specification">Specification</a>
