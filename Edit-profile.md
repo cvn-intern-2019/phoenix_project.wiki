@@ -8,4 +8,4 @@
 
 # Specofocation
 ## Edit profile
-![alt](https://imgur.com/ThDOHGp)
+![alt](https://i.imgur.com/ThDOHGp.png)
