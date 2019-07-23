@@ -53,8 +53,9 @@ When click on Question Set List on header, host will be redirected to this page.
 #### List
 * POST/Question_set/New
 ```
-|Tables        |Are           |Cool  |
-|:-------------|:-------------| ------|
-|col 3 is      |right-aligned | $1600 |
+| Change type |      Parameters     |  Value  |  Note  |  
+|-------------|:-------------------:|--------:|-------:|  
+|    Update   |  _token| String  | Hidden CSRF token |  
+|    Update   |  email | String  | Email of user |  
 ```
 
