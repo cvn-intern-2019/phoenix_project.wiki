@@ -4,7 +4,6 @@
         * [Item descriptions](#item-description)
         * [Operations](#operations)
 * [Internal specification](#internal-specification)
-    * [Schema, data](#schema-data)
     * [Parameters of request](#parameters-of-request)
 * [Checklist](#checklist)
 
@@ -12,7 +11,7 @@
 ## Edit profile
 ![alt](https://i.imgur.com/cn3cbqJ.png)
 ## Summary
-After clicked on user menu, user will be redirected to this page. User can change email then press Enter or click on Save button to login to the site.
+After clicked on user menu, user will be redirected to this page. User can change email then press Enter or click on Save button to save change.
 ### Item description
 * Item-1: Username disable field.
 * Item-2: Email input field.
@@ -28,8 +27,6 @@ After clicked on user menu, user will be redirected to this page. User can chang
     * If user provide email field is nothing, user will be prompted to add missing fields.  
 ![alt](https://i.imgur.com/cn3cbqJ.png)
 # Internal specification
-## Schema, data
-None
 ## Parameters of request:
 **List**
 * POST /editprofile  
@@ -37,7 +34,7 @@ None
 | Change type |      Parameters     |  Value  |  Note  |  
 |-------------|:-------------------:|--------:|-------:|  
 |    Update   |  _token| String  | Hidden CSRF token |  
-|    Update   |  identity | String  | Email of user |  
+|    Update   |  email | String  | Email of user |  
 
 # Checklist
 | Email |      Expectation response    |
