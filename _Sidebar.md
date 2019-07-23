@@ -5,7 +5,7 @@
     * Profile Management
         * [Edit profile](https://github.com/cvn-intern-2019/phoenix_project/wiki/Edit-profile)
         * [Change password](https://github.com/cvn-intern-2019/phoenix_project/wiki/Change-password)
-    * [Question sets](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question-sets)
+    * [Question sets](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Active-and-Inactive-a-question-sets)
     * [Question](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question)
     * [Play game](https://github.com/cvn-intern-2019/phoenix_project/wiki/Play-game)
 * [Database](https://github.com/cvn-intern-2019/phoenix_project/wiki/Database)
