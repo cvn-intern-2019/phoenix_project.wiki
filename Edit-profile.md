@@ -37,7 +37,7 @@ None
 |    Update   |  _token| String  | Hidden CSRF token |  
 |    Update   |  identity | String  | Email of user |  
 
-## Checklist
+# Checklist
 | Email |      Expectation response    |
 |-------------|:-------------------:|
 |    Empty   |  Ask user to fill  |
