@@ -1,10 +1,10 @@
 * [Specification](#specification)
-    * [Edit profile]()
-    * [Summary]()
-        * [Item descriptions]()
-        * [Operations]()
-* [Internal specification]()
-* [Checklist]()
+    * [Edit profile](#edit-profile)
+    * [Summary](#summary)
+        * [Item descriptions](#item-description)
+        * [Operations](#operations)
+* [Internal specification](#internal-specification)
+* [Checklist](#checklist)
 
 # Specification
 ## Edit profile
