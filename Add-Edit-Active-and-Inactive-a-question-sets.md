@@ -6,6 +6,7 @@
   * [Internal specification]()
     * [Parameters of request]()
       * [List]()
+  * [Check list]()
 
 # Specification
 ## Add/Edit/Active/Inactive a question set
@@ -52,10 +53,40 @@ When click on Question Set List on header, host will be redirected to this page.
 ### Parameter of request
 #### List
 * POST/Question_set/New
-```
-| Change type |      Parameters     |  Value  |  Note  |  
-|-------------|:-------------------:|--------:|-------:|  
-|    Update   |  _token| String  | Hidden CSRF token |  
-|    Update   |  email | String  | Email of user |  
-```
+
+| Change type |      Parameters     |  Value  |  Note                       |  
+|:------------|:--------------------|--------:|:----------------------------|  
+|Add          |Title                | String  | Title of question set       |  
+|Add          |Description          | String  | Description of question set |  
+|Add          |Image                | String  | Image of question set       |  
+|Add          |State                | Tinyint | Status of question se       |  
+
+* POST/Question_set/Edit
+
+| Change type |      Parameters     |  Value  |  Note                                   |  
+|:------------|:--------------------|--------:|:----------------------------------------|  
+|Add          |Title                | String  | New title of editing question set       |  
+|Add          |Description          | String  | New description of editing question set |  
+|Add          |Image                | String  | New image of editing question set       |  
+|Add          |State                | Tinyint | New status of editing question set      |  
+
+* POST/Question_set/State change
+
+| Change type |      Parameters     |  Value  |  Note                                   |  
+|:------------|:--------------------|--------:|:----------------------------------------|  
+|Add          |State                | Tinyint | New status of editing question set      | 
+
+## Check list
+### Add new question set
+* Success
+  * Title and description of question set contains 1 to 100 characters
+* Failure
+  * Title and description of question set has more than 100 characters
+### Edit question set
+* Success
+  * Title and description of question set contains 1 to 100 characters
+* Failure
+  * Able to perform an SQL injection attack.
+  * Title and description of question set has more than 100 characters
+
 
