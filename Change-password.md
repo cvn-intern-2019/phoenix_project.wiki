@@ -4,48 +4,51 @@
         * [Item descriptions](#item-description)
         * [Operations](#operations)
 * [Internal specification](#internal-specification)
-    * [Schema, data](#schema-data)
     * [Parameters of request](#parameters-of-request)
 * [Checklist](#checklist)
 
 # Specification
 ## Edit profile
-![alt](https://i.imgur.com/cn3cbqJ.png)
+![alt](https://i.imgur.com/yq1T6qm.png)
 ## Summary
-After clicked on user menu, user will be redirected to this page. User can change email then press Enter or click on Save button to login to the site.
+When a logged in user accesses url '/changepassword',user will be redirected to this page.
 ### Item description
-* Item-1: Username disable field.
-* Item-2: Email input field.
-* Item-3: Link redirect to Change password page.  
+* Item-1: Current password.
+* Item-2: New password.
+* Item-3: Confirm password.  
 * Item-4: Checkbox Capcha.  
 * Item-5: Save button.  
 ### Operations
 * When user access this page:
-    * If user has not logged in yet, this page will be redirected to home page.  
-    * If user has logged in, user will be shown.  
-* Item-5: When user click on, profile information will be submit.    
-    * If email has existed, user will be ask to re-check and enter another email information.  
-    * If user provide email field is nothing, user will be prompted to add missing fields.  
-![alt](https://i.imgur.com/cn3cbqJ.png)
+    * If user has not logged in yet, user will be redirected to home page.  
+    * If user has logged in, this page will be shown.  
+* Item-5: When user click on, password information will be submit.    
+    * If current password mismatched or confirm password does not match new password, user will be ask to re-check new password and confirm password.
+    * If user provide only 1 or 2 of 3 field or nothing, user will be prompted to add missing fields. 
+![alt](https://i.imgur.com/yq1T6qm.png)
 # Internal specification
-## Schema, data
-None
 ## Parameters of request:
 **List**
-* POST /editprofile  
+* POST /changepassword  
 
 | Change type |      Parameters     |  Value  |  Note  |  
 |-------------|:-------------------:|--------:|-------:|  
-|    Update   |  _token| String  | Hidden CSRF token |  
-|    Update   |  identity | String  | Email of user |  
+|    Add   |  _token| String  | Hidden CSRF token |  
+|    Add   |  current-password | String  | Hidden current password |  
+|    Add   |  new-password | String  | New password |  
+|    Add   |  confirm-password | String  | Confirm password  |  
 
 # Checklist
-| Email |      Expectation response    |
-|-------------|:-------------------:|
-|    Empty   |  Ask user to fill  |
-|    **Invalid**   |  Editprofile page with wrong email format notification |
-|    **Valid**   |  Redirect to Editprofile |
+| Current password |      Current password     |  Current password  |  Expectation response  |  
+|:-------------:|:-------------------:|:--------:|:-------:|  
+|    Empty   |  Empty | Empty  | Ask user to fill | 
+|  Only 1 of 3 fields is Empty | | |Ask user to fill |  
+|    2 of 3 fields is Empty   | | |  Ask user to fill |  
+|    Mismatch   |  Any  | Any  | Change password page with error on item-1 |  
+|    Match   |  Any | Mismatch  | Change password page with error on item-3  | 
+|    Match   |  Any | Match  | Redirect to Change password page  | 
 
 * Empty: Leave the fill empty.
-* **Invalid**: An email which not following format.
-* **Valid**: An right formatted email which is available in database.
+* Any: Filled by any data.
+* **Mismatch**: A password different from the one given user was set or confirm password different form new password.
+* **Match**: A password same as the one given user was set or confirm password same as new password.
