@@ -2,10 +2,11 @@
 ## Sign up
 ![SIGN UP IMG](https://i.imgur.com/yR0dV0G.png)
 ## Summary
-This is the homepage of the app. User need to choose which role he/ she want to be: **Player** or **Host**
+This is the homepage for player of the app. User need to fill the room's **PIN** and **Nickname** of that user
 ### Items description
-* Item-1: Player option
-* Item-2: Host option
+* Item-1: PIN
+* Item-2: Nickname
+* Item-3: Join button
 ### Operations
 * After user clicking **item-1**, user will be redirect to **Player-Homepage** page.
 * After user clicking **item-2**, user will be redirect to **Sign in** page.
