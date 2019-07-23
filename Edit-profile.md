@@ -41,5 +41,9 @@ None
 | Email |      Expectation response    |
 |-------------|:-------------------:|
 |    Empty   |  Ask user to fill  |
-|    Invalid   |  Editprofile page with wrong format notification |
-|    Valid   |  Redirect to Editprofile |
+|    **Invalid**   |  Editprofile page with wrong email format notification |
+|    **Valid**   |  Redirect to Editprofile |
+
+Empty: Leave the fill empty.
+Invalid: An email which not following format.
+Valid: An right formatted email which is available in database.
