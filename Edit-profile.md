@@ -18,3 +18,9 @@ Item-3: Link redirect to Change password page.
 Item-4: Checkbox Capcha.  
 Item-5: Save button.  
 ### Operations
+* When user access this page:
+    * If user has not logged in yet, this page will be redirected to home page.  
+    * If user has logged in, user will be shown.  
+* Item-4: When user click on, profile information will be submit.    
+    * If email has existed, user will be ask to re-check and enter another email information.  
+    * If user provide email field is nothing, user will be prompted to add missing fields.  
