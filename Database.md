@@ -4,13 +4,13 @@
     * [questions](#table-questions)
     * [questionsets](#table-questionsets)
     * [user](#table-users)
-    * [user_seats](#table-user-seats)
+    * [user_questionset](#table-user_questionset)
     
 # <a name="specification">Specification</a>
 ## <a name="class-diagram">Class diagram</a>
 ![alt text](https://i.imgur.com/QfE2Ha6.png)
 ## <a name="tables">Tables</a>
-### <a name="table-questions">Questions</a>
+### <a name="table-questions">questions</a>
 
 ```
 CREATE TABLE `questions` (
@@ -81,27 +81,21 @@ CREATE TABLE `users` (
     - `user_password`: varchar(45), the password which had been encoded.
     - `user_email`: varchar(45), the email of user.
 
-### <a name="table-user-seats">user_seats</a>
+### <a name="table-user_questionset">user_questionset</a>
 
 ```
-CREATE TABLE `user_seats` (
-  `user_id` int(10) unsigned NOT NULL,
-  `seat_map_id` int(10) unsigned NOT NULL,
-  `x` smallint(6) NOT NULL,
-  `y` smallint(6) NOT NULL,
-  KEY `user_seats_user_id_foreign` (`user_id`),
-  KEY `user_seats_seat_map_id_foreign` (`seat_map_id`),
-  CONSTRAINT `user_seats_seat_map_id_foreign` FOREIGN KEY (`seat_map_id`) REFERENCES `seat_maps` (`id`) ON DELETE CASCADE,
-  CONSTRAINT `user_seats_user_id_foreign` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=utf32 COLLATE=utf32_vietnamese_ci;
-ALTER TABLE `user_seat`
-  ADD PRIMARY KEY (`user_id`,`seat_map_id`);
+CREATE TABLE `user_questionset` (
+  `user_id` bigint(20) NOT NULL,
+  `questionset_id` bigint(20) NOT NULL,
+  PRIMARY KEY (`user_id`,`questionset_id`),
+  KEY `UQ_Q_idx` (`questionset_id`),
+  CONSTRAINT `UQS_Q` FOREIGN KEY (`questionset_id`) REFERENCES `questionsets` (`questionset_id`),
+  CONSTRAINT `UQS_U` FOREIGN KEY (`user_id`) REFERENCES `users` (`user_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 ```
 
 #### Description
-- This table stores the values of the user positions on each seat map. Each row includes:
+- This table stores the values of the user id and questionset id. Each row includes:
     - `user_id`: int(10), the id of the user.
-    - `seat_map_id` : int(10), id of the seat map.
-    - `x`: smallint(6), the X coordinate of that user's position on that seat map (1 ~ 0.01%).
-    - `y`: smallint(6), the Y coordinate of that user's position on that seat map (1 ~ 0.01%).
-- When you delete a user or a seat map, all of its user_seat will be deleted too.
+    - `questionset_id` : int(10), id of the questionset.
+    
