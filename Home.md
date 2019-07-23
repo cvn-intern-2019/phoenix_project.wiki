@@ -1,5 +1,5 @@
 * [Home](https://github.com/cvn-intern-2019/phoenix_project/wiki)
-    * [Page 1]()
+    * [Home view](https://github.com/cvn-intern-2019/phoenix_project/wiki/Home-view)
     * [Page 1]()
     * [Page 1]()
     * [Page 1]()
