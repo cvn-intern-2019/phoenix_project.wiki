@@ -8,4 +8,4 @@
 
 # Specofocation
 ## Edit profile
-![alt](https://i.imgur.com/ZSgE7e1.png)
+![alt](https://i.imgur.com/cn3cbqJ.png)
