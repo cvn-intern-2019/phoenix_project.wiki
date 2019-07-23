@@ -1,2 +1,2 @@
 * [Specification]()
-    * [Edit profile page]()
+    * [Edit profile]()
