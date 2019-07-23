@@ -1,2 +1,2 @@
 # Specification
-![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+![SIGN UP IMG](https://i.imgur.com/Kl4bE8S.png)
