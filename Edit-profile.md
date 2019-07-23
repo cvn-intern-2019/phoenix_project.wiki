@@ -1,7 +1,7 @@
 * [Specification]()
     * [Edit profile]()
     * [Summary]()
-        * [Item descriptions]
-        * [Operations]
+        * [Item descriptions]()
+        * [Operations]()
 * [Internal specification]()
 * [Checklist]()
