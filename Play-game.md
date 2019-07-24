@@ -5,9 +5,6 @@
     * [Summary](#summary)
         * [Item descriptions](#item-description)
         * [Operations](#operations)
-* [Internal specification](#internal-specification)
-    * [Parameters of request](#parameters-of-request)
-* [Checklist](#checklist)
 
 # Specification
 ## Host
