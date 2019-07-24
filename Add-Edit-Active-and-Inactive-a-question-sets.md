@@ -19,9 +19,9 @@ When click on Question Set List on header, host will be redirected to this page.
  * Item-3: State
  * Item-4: Create new game room button
  * Item-5: Edit question set button
- * Item-6: Question set title
- * Item-7: Question set description.
- * Item-8: Add new questions set button.
+ * Item-6: Title of question set.
+ * Item-7: Description of question set.
+ * Item-8: Add new question set button.
 ### Operations:
   * Item-4: On item-4 click:
     * If status of question sets is active, we will create a new game room.
@@ -30,9 +30,12 @@ When click on Question Set List on header, host will be redirected to this page.
     * If it is inactive, we do not create a new game room
   * Item-5: On Item-5 click:
     * Move to the edit question sets screen.
-    ![Edit question set](https://i.imgur.com/5tS6abf.png)
-      * Iftitle or description of question sets  has a text longer than 100 character, an error notification will appear to anounce about the error.
-      *  If title or description of question sets has an  available text and short than 100 character, the title or description of the question sets will be changed to new text. 
+    ![Edit question set](https://i.imgur.com/pauQCL0.png)
+      * If title (Item-1) or description (Item-2) of question sets  has a text longer than 100 character, an error notification will appear to anounce about the error.
+      * If title (Item-1) or description (Item-2) of question sets has an  available text and short than 100 character, the title or description of the question sets will be changed to new text. 
+      * ( Item-3) You can switch from active to inactive to change status of question set.
+      * ( Item-4) You can change a new image for question set.
+      * ( Item-5) Click save button to confirm the change or cancel to return to the first state.
    * Item-6&7: On item 6 or 7 click, display question set detail.
     ![question set detail](https://i.imgur.com/hXIbxtm.jpg)
      * Item-1: Question set selected
@@ -46,6 +49,7 @@ When click on Question Set List on header, host will be redirected to this page.
      * Item-4: Add text of question set description
      * Item-5: Select box status
      * Item-6: Button save and cancel
+### Operations:
        * Item 2: On item-2 click: a image will be selected.
        * Item 3 & 4: If title or description of question sets has an  available text and short than 100 character,  a new title or description of the question set will be created.
        * Item 5: Set the status of question set. Default status is active.
