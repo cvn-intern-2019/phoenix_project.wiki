@@ -8,5 +8,7 @@
         * [Change password](https://github.com/cvn-intern-2019/phoenix_project/wiki/Change-password)
     * [Question sets](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Active-and-Inactive-a-question-sets)
     * [Question](https://github.com/cvn-intern-2019/phoenix_project/wiki/Add-Edit-Delete-a-question)
-    * [Waiting room](https://github.com/cvn-intern-2019/phoenix_project/wiki/Waiting-room)
+    * Play game
+        * [Waiting room](https://github.com/cvn-intern-2019/phoenix_project/wiki/Waiting-room)
+        * [Question & Answer](https://github.com/cvn-intern-2019/phoenix_project/wiki/Question-&-Answer)
 * [Database](https://github.com/cvn-intern-2019/phoenix_project/wiki/Database)
