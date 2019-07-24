@@ -79,12 +79,12 @@ When user logged, user will be redirected to this page. User can add, edit quest
 * Success
   * Title and description of question set contains 1 to 100 characters
 * Failure
-  * Title and description of question set has more than 100 characters
+  * Title or description of question set has more than 100 characters
 ### Edit question set
 * Success
   * Title and description of question set contains 1 to 100 characters
 * Failure
   * Able to perform an SQL injection attack.
-  * Title and description of question set has more than 100 characters
+  * Title or description of question set has more than 100 characters
 
 
