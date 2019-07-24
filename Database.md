@@ -36,6 +36,7 @@ CREATE TABLE `questions` (
     - `question_answer`: nvarchar(50), answer for question.
     - `question_answercorrect`: tinyint(1), correct answer for question.
     - `questionset_id`: bigint(20), id of questionset.
+    - `question_image` varchar(45) CHARACTER SET utf8 COLLATE utf8_general_ci DEFAULT NULL,
 
 
 
