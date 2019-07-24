@@ -1,5 +1,5 @@
 # Specification
-## Sign up
+## Home
 ![SIGN UP IMG](https://i.imgur.com/3gM7v76.png)
 ## Summary
 This is the homepage of the app. User need to choose which role he/ she want to be: **Player** or **Host**
