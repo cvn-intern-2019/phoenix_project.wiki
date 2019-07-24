@@ -1,5 +1,6 @@
 * [Home](https://github.com/cvn-intern-2019/phoenix_project/wiki)
     * [Home view](https://github.com/cvn-intern-2019/phoenix_project/wiki/Home-view)
+    * [Player Homepage](https://github.com/cvn-intern-2019/phoenix_project/wiki/Player-Homepage)
     * [Sign Up](https://github.com/cvn-intern-2019/phoenix_project/wiki/Sign-Up)
     * [Sign In/ Out](https://github.com/cvn-intern-2019/phoenix_project/wiki/Sign-In--Out)
     * Profile Management
