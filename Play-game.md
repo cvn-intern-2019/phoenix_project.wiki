@@ -1,5 +1,5 @@
 * [Specification](#specification)
-    * [Playgame](#playgame)
+    * Waiting room
         * [Host](#host)
         * [Player](#player)
     * [Summary](#summary)
