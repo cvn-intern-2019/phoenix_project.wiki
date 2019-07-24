@@ -74,7 +74,7 @@ When click on Title of question set, host will be redirected to this page. Host 
   * Content and answers of question contains 1 to 100 characters
   * There are 4 answers
 * Failure
-  * Content and answers of question has more than 100 characters
+  * Content or answers of question has more than 100 characters
   * There are not 4 answers
 ### Edit question 
 * Success
@@ -82,7 +82,7 @@ When click on Title of question set, host will be redirected to this page. Host 
   * There are 4 answers
 * Failure
   * Able to perform an SQL injection attack.
-  * Content and answers of question has more than 100 characters
+  * Content or answers of question has more than 100 characters
   * There are not 4 answers
 ### Delete question 
 * Success
