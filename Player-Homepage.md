@@ -2,7 +2,7 @@
 ## Sign up
 ![SIGN UP IMG](https://i.imgur.com/yR0dV0G.png)
 ## Summary
-This is the homepage for player of the app. User need to fill the room's **PIN** and **Nickname** of that user
+This is the homepage for player of the app. User need to fill the room's `PIN` and `Nickname` of that user
 ### Items description
 * Item-1: PIN
 * Item-2: Nickname
