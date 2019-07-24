@@ -46,7 +46,7 @@ When a logged in user accesses url '/changepassword',user will be redirected to 
 |    2 of 3 fields is Empty   | | |  Ask user to fill |  
 |    **Mismatch**   |  Any  | Any  | Change password page with error on item-1 |  
 |    **Match**   |  Any | Mismatch  | Change password page with error on item-3  | 
-|   ** Match**  |  Any | Match  | Redirect to Change password page  | 
+|   **Match**  |  Any | Match  | Redirect to Change password page  | 
 
 * Empty: Leave the fill empty.
 * Any: Filled by any data.
