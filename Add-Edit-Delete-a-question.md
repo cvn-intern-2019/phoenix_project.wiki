@@ -10,23 +10,32 @@
 
 # Specification
 ## Add/Edit/Delete a new question
-![Question page](https://i.imgur.com/hXIbxtm.jpg)
+![Question page](https://i.imgur.com/IDgnUem.png)
 ## Summary
 When click on Title of question set, host will be redirected to this page. Host can add, edit, delete question.
 ### Item description
   * Item-1: Question set selected
-  * Item-2: Question group.
-  * Item-3: Add new question button.
+  * Item-2: Status of question set
+  * Item-3: Group button create new game and edit question set.
+  * Item-4: Group edit and delete the question.
+  * Item-5: Question list.
+  * Item-6: Add new question button.
 ### Operations:
-  * Item-4: On item-4 click:
-    * If status of question sets is active, we will create a new game room.
-      * A new game room created with Pin Code 4 numbers.
-      * Move to the waiting game Screen.
+  * Item-4: On group item-4 click:
+    * When click edit button, host will be redirected to this page. 
+      ![Edit question](https://i.imgur.com/6fhO8Ee.png)
+      * Item-2: A image will be chosen or none.
+      * Item-3: 
+        * If content of question has a text longer than 100 character, an error notification will appear to anounce about the error.
+        * If content of question has an  available text and short than 100 character, the content of question will be changed to new text.
+      * Item-4: Enter 4 answers to the question. The length of the text does not exceed 100 characters.
+      * Item-5: Choose a correct answer of question.
+      * Item-6: 
     * If it is inactive, we do not create a new game room
   * Item-5: On Item-5 click:
     * Move to the edit question sets screen.
-    ![Edit question set](https://i.imgur.com/5tS6abf.png)
-      * Iftitle or description of question sets  has a text longer than 100 character, an error notification will appear to anounce about the error.
+  
+      * If title or description of question sets  has a text longer than 100 character, an error notification will appear to anounce about the error.
       *  If title or description of question sets has an  available text and short than 100 character, the title or description of the question sets will be changed to new text. 
    * Item-6&7: On item 6 or 7 click, display question set detail.
     ![question set detail](https://i.imgur.com/hXIbxtm.jpg)
