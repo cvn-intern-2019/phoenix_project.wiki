@@ -31,6 +31,6 @@ When question's time is out, this page will be shown, players choose an answer.
 * Item-2: Image for question.
 * Item-3: Answer.
 #### Operations
-* When user access, this page will be show with time out is Item-4
-* Item-3: If players choose 1 of 4 answer or nothing, user will redirect to score page after each question.
+* When user access, this page will be shown with time out is Item-4.
+* Item-3: If players chosen 1 of 4 answer or nothing, user will redirect to score page when out of time Item-1.
 ![alt](https://i.imgur.com/KBSQ3lW.png)
