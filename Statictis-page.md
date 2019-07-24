@@ -10,7 +10,9 @@
 ## Host
 ![alt](https://i.imgur.com/SqktgNl.png)
 ## Player
+### Final statictis
 ![alt](https://i.imgur.com/XHVUED6.png)
+### Statictis after each question
 ![alt](https://i.imgur.com/jtovkmz.png)
 ## Summary
 When end of questions, this page will be shown.
