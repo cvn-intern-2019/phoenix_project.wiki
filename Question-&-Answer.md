@@ -21,11 +21,11 @@ When Host start game, user will redirect to this page with first question.
 * Item-4: Time show the question.
 * Item-5: Question content.
 #### Operations
-* When user access, this page will be show with time out is Item-4
+* When user access, the question's content will be shown within time out in Item-4
 ### Answer
 ![alt](https://i.imgur.com/mmQjxcC.png)
 ### Summary
-When question time out, this page will be shown, players choose an answer.
+When question's time is out, this page will be shown, players choose an answer.
 #### Item description
 * Item-1: Time for answer.
 * Item-2: Image for question.
