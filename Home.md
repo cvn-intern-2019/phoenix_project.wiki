@@ -11,4 +11,6 @@
     * Play game
         * [Waiting room](https://github.com/cvn-intern-2019/phoenix_project/wiki/Waiting-room)
         * [Question & Answer](https://github.com/cvn-intern-2019/phoenix_project/wiki/Question-&-Answer)
+        * [Statictis page](https://github.com/cvn-intern-2019/phoenix_project/wiki/Statistic-page)
 * [Database](https://github.com/cvn-intern-2019/phoenix_project/wiki/Database)
+
