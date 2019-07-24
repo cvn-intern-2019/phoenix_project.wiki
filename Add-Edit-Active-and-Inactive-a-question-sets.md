@@ -26,8 +26,8 @@ When user logged, user will be redirected to this page. User can add, edit quest
   * Item-4: On item-4 click:
     * If status of question sets is active, we will create a new game room.
       * A new game room created with Pin Code 4 numbers.
-      * Move to the waiting game Screen.
-    * If it is inactive, we do not create a new game room
+      * Move to the waiting room.
+    * If it is inactive, item-4 will inactive so we can't create a new game room
   * Item-5: On Item-5 click:
     * Move to the edit question sets screen.
     ![Edit question set](https://i.imgur.com/pauQCL0.png)
@@ -35,7 +35,7 @@ When user logged, user will be redirected to this page. User can add, edit quest
       * If title (Item-1) or description (Item-2) of question sets has an  available text and short than 100 character, the title or description of the question sets will be changed to new text. 
       * ( Item-3) You can switch from active to inactive to change status of question set.
       * ( Item-4) You can change a new image for question set.
-      * ( Item-5) Click save button to confirm the change or cancel to return to the first state.
+      * ( Item-5) Click save button to confirm the change or cancel to return to the list question sets.
    * Item-6&7: On item 6 or 7 click, display question set detail.
     ![question set detail](https://i.imgur.com/hXIbxtm.jpg)
      * Item-1: Question set selected
@@ -43,7 +43,7 @@ When user logged, user will be redirected to this page. User can add, edit quest
      * Item-3: Add new question button.
    * Item-8: On item-8 click:
       ![question set add](https://i.imgur.com/kLwChci.jpg)
-     * Item-1: page heading
+     * Item-1: Page heading
      * Item-2: Image of question set
      * Item-3: Add text of question set title
      * Item-4: Add text of question set description
@@ -73,12 +73,6 @@ When user logged, user will be redirected to this page. User can add, edit quest
 |Add          |Description          | String  | New description of editing question set |  
 |Add          |Image                | String  | New image of editing question set       |  
 |Add          |State                | Tinyint | New status of editing question set      |  
-
-* POST/Question_set/State change
-
-| Change type |      Parameters     |  Value  |  Note                                   |  
-|:------------|:--------------------|--------:|:----------------------------------------|  
-|Add          |State                | Tinyint | New status of editing question set      | 
 
 ## Check list
 ### Add new question set
