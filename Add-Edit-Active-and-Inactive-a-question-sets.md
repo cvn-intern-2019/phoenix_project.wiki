@@ -12,7 +12,7 @@
 ## Add/Edit/Active/Inactive a question set
 ![Question sets page](https://i.imgur.com/my8zx5f.png)
 ## Summary
-When user logged, user will be redirected to this page. User can add, edit question set.
+When user logged, user will be redirected to this page. User can add, edit or create room with that question set.
 ### Item description
  * Item-1: Page heading.
  * Item-2: Image of question set
