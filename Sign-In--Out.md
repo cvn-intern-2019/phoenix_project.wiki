@@ -1,6 +1,6 @@
 # Specification
 ## Sign In
-![SIGN UP IMG](https://i.imgur.com/Kl4bE8S.png)
+![SIGN UP IMG](https://i.imgur.com/NCpQntb.png)
 ## Summary
 After clicking "Sign in" button, user will be redirected to this page. User need to enter username and password then press **Enter** or click on **Sign in** button to login to the site.
 ### Items description
@@ -42,4 +42,14 @@ After clicking "Sign in" button, user will be redirected to this page. User need
 * Semi-valid: An right formatted email or username which is not available in database.
 * Valid: An right formatted email or username which is available in database.
 * Mismatch: A password different from the one given user was set.
-* Match: A password same as the one given user was set. 
+* Match: A password same as the one given user was set.
+
+## Sign Out
+![SIGN Out IMG](https://i.imgur.com/mkgkkTy.png)
+## Summary
+After clicking "Sign Out" button, user will be redirected to home page and can't no longer use some features require sign in 
+### Items description
+* Item-1: Sign out
+### Operations
+* When user click this link:
+  * User will be redirected to home page and can't no longer use some features require sign in 
