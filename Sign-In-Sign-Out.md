@@ -49,7 +49,7 @@ After clicking "Sign in" button, user will be redirected to this page. User need
 ## Summary
 After clicking "Sign Out" button, user will be redirected to home page and can't no longer use some features require sign in 
 ### Items description
-* Item-1: Sign out
+* Item: Sign out
 ### Operations
 * When user click this link:
   * User will be redirected to home page and can't no longer use some features require sign in 
