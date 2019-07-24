@@ -45,7 +45,7 @@ After clicking "Sign in" button, user will be redirected to this page. User need
 * Match: A password same as the one given user was set.
 
 ## Sign Out
-![SIGN Out IMG](https://i.imgur.com/mkgkkTy.png)
+![SIGN Out IMG](https://i.imgur.com/Hz1xXED.png)
 ## Summary
 After clicking "Sign Out" button, user will be redirected to home page and can't no longer use some features require sign in 
 ### Items description
