@@ -8,20 +8,37 @@ This is the homepage for player of the app. User need to fill the room's **PIN**
 * Item-2: Nickname
 * Item-3: Join button
 ### Operations
-* After user clicking **item-1**, user will be redirect to **Player-Homepage** page.
-* After user clicking **item-2**, user will be redirect to **Sign in** page.
+* When user access this page:
+  * User fill in 2 items (1 - 2)
+* After user clicking Item-3
+  * Item-1-Error: The system check if the `PIN` in Item-1 is correct or not, if not error will pop up.
+  * Item-2-Error: The system check if the `Nickname` in Item-2 is null or not, if not error will pop up.
 # Internal specification
 ## Parameters of request
-* GET/ Player-Homepage
-* GET/ Sign in
+* POST / Join room
+
+| Change type | Parameters | Value  | Note              |
+|-------------|------------|--------|-------------------|
+| Add         | _token     | String | Hidden CSRF token |
+| Add         | PIN        | String | Room's PIN        |
+| Add         | Nickname   | String | User's nickname   |
+
 ## Restriction
-NULL
+* `PIN`: must be 4 characters (0 ➜ 9) and is required
+* `Nickname`: must be more than 3 characters and is required
 ## Checklist
 
-| PLayer-Homepage | Sign in | Expectation response                   |
-|:---------------:|:-------:|----------------------------------------|
-|      Click      |   None  | App will redirect to `Player-Homepage` |
-|       None      |  Click  | App will redirect to `Sign in`         |
+| Game PIN | Nickname |    Expectation response   |
+|:--------:|:--------:|:--------------------------|
+|   Empty  |   Empty  | Ask user to fill          |
+|   Empty  |    Any   | Ask user to fill          |
+|    Any   |   Empty  | Ask user to fill          |
+|  Invalid |  Invalid | Wrong format notification |
+|  Invalid |   Valid  | Wrong format notification |
+|   Valid  |  Invalid | Wrong format notification |
+|   Valid  |   Valid  | Redirect to Waiting       |
 
-* Click: click on that option
-* None: not do anything with that option
+* Empty: Leave the fill empty.
+* Any: Filled by any data.
+* Invalid: `PIN` or `Nickname` which not following format.
+* Valid: An right formatted `PIN` or `Nickname`
