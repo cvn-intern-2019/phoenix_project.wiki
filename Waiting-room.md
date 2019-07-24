@@ -12,7 +12,7 @@
 ## Player
 ![alt](https://i.imgur.com/4LewXrF.png)
 ## Summary
-When user enter a correct PIN and enter Name, user will be redirect to this page and wait for Host start the game.
+When user enter a correct PIN and enter Name, user will be redirect to this page and wait for Host to start the game.
 ### Item description
 * Item-1: PIN room.
 * Item-2: Number player has join.
