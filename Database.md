@@ -8,7 +8,7 @@
     
 # <a name="specification">Specification</a>
 ## <a name="class-diagram">Class diagram</a>
-![alt text](https://i.imgur.com/QfE2Ha6.png)
+![alt text](https://i.imgur.com/qzlXZGS.png)
 ## <a name="tables">Tables</a>
 ### <a name="table-questions">questions</a>
 
@@ -22,6 +22,7 @@ CREATE TABLE `questions` (
   `question_answer4` nvarchar(50) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL,
   `question_answercorrect` tinyint(1) NOT NULL,
   `questionset_id` bigint(20) NOT NULL,
+  `question_image` varchar(45) DEFAULT NULL,
   PRIMARY KEY (`question_id`),
   KEY `Q-QS_idx` (`questionset_id`),
   CONSTRAINT `Q-QS` FOREIGN KEY (`questionset_id`) REFERENCES `questionsets` (`questionset_id`)
