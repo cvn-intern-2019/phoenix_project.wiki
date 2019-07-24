@@ -24,6 +24,7 @@ When click on Title of question set, host will be redirected to this page. Host 
   * Item-4: On group item-4 click:
     * When click edit button, host will be redirected to this page. 
       ![Edit question](https://i.imgur.com/6fhO8Ee.png)
+      * Item-1: No. of questions.
       * Item-2: A image will be chosen or none.
       * Item-3: 
         * If content of question has a text longer than 100 character, an error notification will appear to anounce about the error.
@@ -32,7 +33,7 @@ When click on Title of question set, host will be redirected to this page. Host 
       * Item-5: Choose a correct answer of question.
       * Item-6: Click save button to confirm the change or cancel to return to the first state.
     * When click delete button, The question will be deleted.
-  * Item-6: On Item-5 click:
+  * Item-6: On Item-6 click:
     * Move to the add new question screen (the same edit screen).
       * If content of question has a text longer than 100 character, an error notification will appear to anounce about the error, else A new content of question will be created. 
       * A image will be chosen or none
@@ -61,11 +62,11 @@ When click on Title of question set, host will be redirected to this page. Host 
 |Add          |Answer correct       | Tinyint | New answer correct of editing question  | 
 |Add          |Image                | String  | New image of editing question           | 
 
-* POST/Question/State change
+* POST/Question/Delete
 
 | Change type |      Parameters     |  Value  |  Note                                   |  
 |:------------|:--------------------|--------:|:----------------------------------------|  
-|Add          |question_id          | Tinyint | Id of deleting question                 | 
+|Add          |question_id          | Bigint | Id of deleting question                 | 
 
 ## Check list
 ### Add new question 
