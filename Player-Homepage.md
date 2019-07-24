@@ -1,5 +1,5 @@
 # Specification
-## Sign up
+## Player Homepage
 ![SIGN UP IMG](https://i.imgur.com/yR0dV0G.png)
 ## Summary
 This is the homepage for player of the app. User need to fill the room's `PIN` and `Nickname` of that user
