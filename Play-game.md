@@ -10,6 +10,8 @@
 * [Checklist](#checklist)
 
 # Specification
+## Host
+![alt](https://i.imgur.com/4Spejsf.png)
 ## Player
 ![alt](https://i.imgur.com/4LewXrF.png)
 ## Summary
