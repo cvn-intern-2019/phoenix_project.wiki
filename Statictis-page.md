@@ -27,6 +27,6 @@ When end of questions, this page will be shown.
 * When user access this page, top 3 highest score will be shown on chart.
 * Item-1: when end of time out Item-1, user will be redirect to Home page.
 * Item-2: Host click on Home button, Host will be redirect to home page.
-* Item-3: Host click on New room button, Host will be redirect to waiting room with another PIM code.
+* Item-3: Host click on New room button, Host will be redirect to waiting room with another PIN code.
 * Item-4: Players click on Quit room button, Players will be redirect to Home page. 
 * Item-5: Show correct or incorrect for answer player had chosen and score for that answer.
