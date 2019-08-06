@@ -10,25 +10,24 @@
 
 # Specification
 ## Add/Edit/Active/Inactive a question set
-![Question sets page](https://i.imgur.com/my8zx5f.png)
+![Question sets page](https://i.imgur.com/xOZ8vez.png)
 ## Summary
 When user logged, user will be redirected to this page. User can add, edit or create room with that question set.
 ### Item description
  * Item-1: Page heading.
- * Item-2: Image of question set
- * Item-3: State
- * Item-4: Create new game room button
- * Item-5: Edit question set button
- * Item-6: Title of question set.
- * Item-7: Description of question set.
- * Item-8: Add new question set button.
+ * Item-2: Add new question set button.
+ * Item-3: Image of question set.
+ * Item-4: Title of question set
+ * Item-5: Create new game room
+ * Item-6: Edit question set button
+ * Item-7: Pagination question set. 
 ### Operations:
-  * Item-4: On item-4 click:
+  * Item-5: On item-5 click:
     * If status of question sets is active, we will create a new game room.
       * A new game room created with Pin Code 4 numbers.
       * Move to the waiting room.
     * If it is inactive, item-4 will inactive so we can't create a new game room
-  * Item-5: On Item-5 click:
+  * Item-6: On Item-6 click:
     * Move to the edit question sets screen.
     ![Edit question set](https://i.imgur.com/pauQCL0.png)
       * If title (Item-1) or description (Item-2) of question sets  has a text longer than 100 character, an error notification will appear to anounce about the error.
