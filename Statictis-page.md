@@ -15,16 +15,14 @@
 ## Summary
 When end of questions, this page will be shown.
 ### Item description
-* Item-1: Time out page.
-* Item-2: Home button( Host). 
-* Item-3: New room button( Host).
-* Item-4: Quit room button( Players).
-* Item-5: Result and score for answer after each question.
-* Item-6: List score of players from start.
+* Item-1: Top 3 players highest score 
+* Item-2: Quit room button.
+* Item-3: Timeout of page.
+* Item-4: Result and score for answer after each question.
+* Item-5: List score of players from start.
 ### Operations
 * When user access this page, top 3 highest score will be shown on chart.
-* Item-1: when end of time out Item-1, user will be redirect to Home page.
-* Item-2: Host click on Home button, Host will be redirect to home page.
-* Item-3: Host click on New room button, Host will be redirect to waiting room with another PIN code.
-* Item-4: Players click on Quit room button, Players will be redirect to Home page. 
-* Item-5: Show correct or incorrect for answer player had chosen and score for that answer.
+* Item-2: Host click on quit button, Host will be redirect to list question sets page.
+* Item-2: Players click on Quit room button, Players will be redirect to Home page. 
+* Item-3: When end of time out Item-3, user will be redirect to next question of final statistic if end of questions.
+* Item-4: Show correct or incorrect for answer player had chosen and score for that answer.
