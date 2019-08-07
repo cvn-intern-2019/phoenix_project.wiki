@@ -1,6 +1,6 @@
 # Specification
 ## Sign up
-![SIGN UP IMG](https://i.imgur.com/Kl4bE8S.png)
+![SIGN UP IMG](https://i.imgur.com/qP0jBHD.png)
 ## Summary
 After clicking "Sign up" button, user will be redirected to this page. User need to enter username, email and password then press **Enter** or click on **Sign up** button to login to the site.
 ### Items description
