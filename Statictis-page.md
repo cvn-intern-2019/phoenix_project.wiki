@@ -1,15 +1,13 @@
 * [Specification](#specification)
-    * Statictis page
-        * [Host](#host)
-        * [Player](#player)
+    * Statictis page(#statictis-page)
+        * [Final statictis](#final-statictis)
+        * [Statictis after each question](#statictis-after-each-question)
     * [Summary](#summary)
         * [Item descriptions](#item-description)
         * [Operations](#operations)
 
 # Specification
-## Host
-![alt](https://i.imgur.com/SqktgNl.png)
-## Player
+## Statistic page
 ### Final statictis
 ![alt](https://i.imgur.com/XHVUED6.png)
 ### Statictis after each question
