@@ -8,9 +8,9 @@
 
 # Specification
 ## Host
-![alt](https://i.imgur.com/4Spejsf.png)
+![alt](https://i.imgur.com/VKYAPvo.png)
 ## Player
-![alt](https://i.imgur.com/4LewXrF.png)
+![alt](https://i.imgur.com/ED31eum.png)
 ## Summary
 When user enter a correct PIN and enter Name, user will be redirect to this page and wait for Host to start the game.
 ### Item description
