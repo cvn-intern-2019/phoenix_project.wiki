@@ -11,7 +11,7 @@
 ### Final statictis
 ![alt](https://i.imgur.com/TTIoNvu.png)
 ### Statictis after each question
-![alt](https://i.imgur.com/jtovkmz.png)
+![alt](https://i.imgur.com/wICqOl8.png)
 ## Summary
 When end of questions, this page will be shown.
 ### Item description
