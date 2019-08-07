@@ -29,19 +29,19 @@ When user logged, user will be redirected to this page. User can add, edit or cr
     * If it is inactive, item-4 will inactive so we can't create a new game room
   * Item-6: On Item-6 click:
     * Move to the edit question sets screen.
-    ![Edit question set](https://i.imgur.com/pauQCL0.png)
+    ![Edit question set](https://i.imgur.com/14nBSfl.png)
       * If title (Item-1) or description (Item-2) of question sets  has a text longer than 100 character, an error notification will appear to anounce about the error.
       * If title (Item-1) or description (Item-2) of question sets has an  available text and short than 100 character, the title or description of the question sets will be changed to new text. 
       * ( Item-3) You can switch from active to inactive to change status of question set.
       * ( Item-4) You can change a new image for question set.
       * ( Item-5) Click save button to confirm the change or cancel to return to the list question sets.
    * Item-6&7: On item 6 or 7 click, display question set detail.
-    ![question set detail](https://i.imgur.com/hXIbxtm.jpg)
+    ![question set detail](https://i.imgur.com/ue8rnyv.png)
      * Item-1: Question set selected
      * Item-2: Question group.
      * Item-3: Add new question button.
    * Item-8: On item-8 click:
-      ![question set add](https://i.imgur.com/kLwChci.jpg)
+      ![question set add](https://i.imgur.com/LI1CySZ.png)
      * Item-1: Page heading
      * Item-2: Image of question set
      * Item-3: Add text of question set title
