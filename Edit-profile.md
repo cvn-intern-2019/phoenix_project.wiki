@@ -16,8 +16,7 @@ When a logged in user accesses url '/editprofile', user will be redirected to th
 * Item-1: Username disable field.
 * Item-2: Email input field.
 * Item-3: Link redirect to change password page.  
-* Item-4: Checkbox capcha.  
-* Item-5: Save button.  
+* Item-4: Save button.  
 ### Operations
 * When user access this page:
     * If user has not logged in yet, this page will be redirected to home page.  
