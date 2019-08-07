@@ -9,15 +9,14 @@
 
 # Specification
 ## Edit profile
-![alt](https://i.imgur.com/yq1T6qm.png)
+![alt](https://i.imgur.com/9UfzC5v.png)
 ## Summary
 When a logged in user accesses url '/changepassword',user will be redirected to this page.
 ### Item description
 * Item-1: Current password.
 * Item-2: New password.
 * Item-3: Confirm password.  
-* Item-4: Checkbox capcha.  
-* Item-5: Save button.  
+* Item-4: Save button.  
 ### Operations
 * When user access this page:
     * If user has not logged in yet, user will be redirected to home page.  
@@ -25,7 +24,7 @@ When a logged in user accesses url '/changepassword',user will be redirected to 
 * Item-5: When user click on, password information will be submit.    
     * If current password mismatched or confirm password does not match new password, user will be asked to re-check new password and confirm password.
     * If user provide only 1 or 2 of 3 field or empty, user will be prompted to add missing fields. 
-![alt](https://i.imgur.com/yq1T6qm.png)
+![alt](https://i.imgur.com/GKZ3TLH.png)
 # Internal specification
 ## Parameters of request:
 **List**
