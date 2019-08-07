@@ -9,7 +9,7 @@
 
 # Specification
 ## Edit profile
-![alt](https://i.imgur.com/AjFjMCs.png)
+![alt](https://i.imgur.com/ut9pzFX.png)
 ## Summary
 When a logged in user accesses url '/editprofile', user will be redirected to this page. Server will get id from request session then searching for information from database and render for this page. User can change email then press Enter or click on Save button to save change.
 ### Item description
