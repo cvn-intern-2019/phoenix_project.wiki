@@ -23,23 +23,22 @@ When click on Title of question set, host will be redirected to this page. Host 
 ### Operations:
   * Item-4: On group item-4 click:
     * When click edit button, host will be redirected to this page. 
-      ![Edit question](https://i.imgur.com/6fhO8Ee.png)
-      * Item-1: No. of questions.
-      * Item-2: A image will be chosen or none.
-      * Item-3: 
-        * If content of question has a text longer than 100 character, an error notification will appear to anounce about the error.
-        * If content of question has an  available text and short than 100 character, the content of question will be changed to new text.
-      * Item-4: Enter 4 answers to the question. The length of the text does not exceed 100 characters.
-      * Item-5: Choose a correct answer of question.
-      * Item-6: Click save button to confirm the change or cancel to return to the first state.
+      ![Edit question](https://i.imgur.com/VzPGkUW.png)
+      * Item-1: A image will be chosen or none.
+      * Item-2: 
+        * If content of question has a text longer than 255 character, an error notification will appear to anounce about the error.
+        * If content of question has an  available text and short than 255 character, the content of question will be changed to new text.
+      * Item-3: Enter 4 answers to the question. The length of the text does not exceed 100 characters.
+      * Item-4: Choose a correct answer of question.
+      * Item-5: Click save button to confirm the change or cancel to return to the first state.
     * When click delete button, The question will be deleted.
   * Item-6: On Item-6 click:
     * Move to the add new question screen (the same edit screen).
       * If content of question has a text longer than 100 character, an error notification will appear to anounce about the error, else A new content of question will be created. 
       * A image will be chosen or none
-      * Enter 4 answers to the question. The length of the text does not exceed 100 characters.
+      * Enter 4 answers to the question. The length of the text does not exceed 255 characters.
       * Choose a correct answer of question.
-      * Click save button to create a new question or cancel.
+      * Click save button to create a new question or cancel button to go back.
 ## Internal Specification
 ### Parameter of request
 #### List
