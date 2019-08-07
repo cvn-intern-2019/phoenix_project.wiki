@@ -1,5 +1,5 @@
 * [Specification](#specification)
-    * Statictis page(#statictis-page)
+    * [Statictis page](#statictis-page)
         * [Final statictis](#final-statictis)
         * [Statictis after each question](#statictis-after-each-question)
     * [Summary](#summary)
@@ -9,7 +9,7 @@
 # Specification
 ## Statistic page
 ### Final statictis
-![alt](https://i.imgur.com/XHVUED6.png)
+![alt](https://i.imgur.com/TTIoNvu.png)
 ### Statictis after each question
 ![alt](https://i.imgur.com/jtovkmz.png)
 ## Summary
