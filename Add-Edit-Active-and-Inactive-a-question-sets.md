@@ -30,27 +30,29 @@ When user logged, user will be redirected to this page. User can add, edit or cr
   * Item-6: On Item-6 click:
     * Move to the edit question sets screen.
     ![Edit question set](https://i.imgur.com/14nBSfl.png)
-      * If title (Item-1) or description (Item-2) of question sets  has a text longer than 100 character, an error notification will appear to anounce about the error.
-      * If title (Item-1) or description (Item-2) of question sets has an  available text and short than 100 character, the title or description of the question sets will be changed to new text. 
-      * ( Item-3) You can switch from active to inactive to change status of question set.
+      * If title (Item-2) or description (Item-3) of question sets  has a text longer than 100 character, an error notification will appear to anounce about the error.
+      * If title (Item-2) or description (Item-3) of question sets has an  available text and short than 100 character, the title or description of the question sets will be changed to new text.
       * ( Item-4) You can change a new image for question set.
-      * ( Item-5) Click save button to confirm the change or cancel to return to the list question sets.
-   * Item-6&7: On item 6 or 7 click, display question set detail.
+      * ( Item-5) Display old image of question set. 
+      * ( Item-6) You can switch from active to inactive to change status of question set.
+      * ( Item-7) Click save button to confirm the change or cancel to return to the list question sets.
+   * Item-4: On item 4 click, display question set detail.
     ![question set detail](https://i.imgur.com/ue8rnyv.png)
      * Item-1: Question set selected
-     * Item-2: Question group.
-     * Item-3: Add new question button.
-   * Item-8: On item-8 click:
+     * Item-2: Add new question button.
+     * Item-3: Question group.
+     * Item-4: Pagination question list.
+   * Item-2: On item-2 click:
       ![question set add](https://i.imgur.com/LI1CySZ.png)
      * Item-1: Page heading
-     * Item-2: Image of question set
-     * Item-3: Add text of question set title
-     * Item-4: Add text of question set description
+     * Item-2 Add text of question set title
+     * Item-3: Add text of question set description
+     * Item-4: Image of question set
      * Item-5: Select box status
      * Item-6: Button save and cancel
 ### Operations:
-       * Item 2: On item-2 click: a image will be selected.
-       * Item 3 & 4: If title or description of question sets has an  available text and short than 100 character,  a new title or description of the question set will be created.
+       * Item 2 & 3: If title or description of question sets has an  available text and short than 100 character,  a new title or description of the question set will be created.
+       * Item 4: On item-4 click: a image will be selected.
        * Item 5: Set the status of question set. Default status is active.
 ## Internal Specification
 ### Parameter of request
