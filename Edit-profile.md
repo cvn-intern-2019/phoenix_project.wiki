@@ -24,7 +24,7 @@ When a logged in user accesses url '/editprofile', user will be redirected to th
 * Item-5: When user click on, profile information will be submit.    
     * If email has existed, user will be ask to re-check and enter another email information.  
     * If email field is empty, user will be prompted to add missing fields.  
-![alt](https://i.imgur.com/cn3cbqJ.png)
+![alt](https://i.imgur.com/ybPOSug.png)
 # Internal specification
 ## Parameters of request:
 **List**
